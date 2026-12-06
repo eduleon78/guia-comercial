@@ -1,0 +1,18 @@
+extends layout
+
+block title
+  title #{comercio.nombre} - Guía Comercial
+
+block content
+  h1= comercio.nombre
+  div.detalle-cad
+    p
+      strong Ramo:
+      |  #{comercio.ramo}
+    p
+      strong Teléfono:
+      |  #{comercio.telefono}
+    p
+      strong Dirección:
+      |  #{comercio.direccion}
+    a(href="/") Volver al listado

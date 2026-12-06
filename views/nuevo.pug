@@ -1,0 +1,25 @@
+extends layout
+
+block title
+  title Registrar negocio - Guía Comercial
+
+block content
+  h1 Registrar nuevo negocio
+  if error
+    p.error= error
+  form(action="/comercios" method="POST")
+    div
+      label(for="nombre") Nombre:
+      input#nombre(type="text" name="nombre" required)
+    div
+      label(for="ramo") Ramo:
+      input#ramo(type="text" name="ramo" required)
+    div
+      label(for="telefono") Teléfono:
+      input#telefono(type="text" name="telefono" required)
+    div
+      label(for="direccion") Dirección:
+      input#direccion(type="text" name="direccion" required)
+    button(type="submit") Guardar negocio
+  p
+    a.volver(href="/") Volver al listado

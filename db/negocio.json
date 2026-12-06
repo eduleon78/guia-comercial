@@ -1,0 +1,31 @@
+
+[
+  { "id": 1, 
+    "nombre": "Autopartes Bemas",
+    "ramo": "Repuestos y Accesorios",
+    "ciudad": "Porlamar", 
+    "telefono": "0414-1234567", 
+    "direccion": "Calle miramar, el Poblado, Porlamar" 
+  },
+  { "id": 2, 
+    "nombre": "Comercial los Lozadas", 
+    "ramo": "Repuestos y Accesorios", 
+    "ciudad": "Puerto La Cruz", 
+    "telefono": "0414-7654321", 
+    "direccion": "Calle 12, Puerto La Cruz"   
+  },
+  { "id": 3, 
+    "nombre": "Automotriz Vasquez", 
+    "ramo": "Refrigeracion y Aire Acondicionado", 
+    "ciudad": "Porlamar", 
+    "telefono": "0414-7654321", 
+    "direccion": "Calle 12, Porlamar"   
+  },
+  { "id": 4, 
+    "nombre": "Comercial Chichi", 
+    "ramo": "Ferreteria y Construccion", 
+    "ciudad": "Puerto La Cruz", 
+    "telefono": "0414-7654321", 
+    "direccion": "Calle 12, Puerto La Cruz"   
+  }
+]

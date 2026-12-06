@@ -1,0 +1,164 @@
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  max-width: 760px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #1f2937;
+  background-color: #f9fafb;
+}
+
+h1 {
+  margin-bottom: 1rem;
+}
+
+.lista-comercios {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.comercio-item,
+.detalle-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.comercio-item a {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.comercio-item a:hover {
+  text-decoration: underline;
+}
+
+.comercio-item p,
+.detalle-card p {
+  margin: 0.35rem 0;
+}
+
+.boton-enlace {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.9rem;
+  background: #1d4ed8;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.volver {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.contenedor {
+  max-width: 760px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.site-footer {
+  margin-top: 3rem;
+  padding: 1rem 1.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #6b7280;
+  border-top: 1px solid #e5e7eb;
+}
+
+.filtro-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.filtro-form input,
+.filtro-form select,
+.filtro-form button {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.filtro-form button {
+  background: #1d4ed8;
+  color: #ffffff;
+  border-color: #1d4ed8;
+  cursor: pointer;
+}
+
+.limpiar-filtro {
+  align-self: center;
+  margin-left: 0.25rem;
+  color: #4b5563;
+  text-decoration: none;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+.header-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0.9rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #111827;
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.nav-link {
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  color: #374151;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.nav-link:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.nav-cta {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+.nav-cta:hover {
+  background-color: #1e40af;
+  color: #ffffff;
+}

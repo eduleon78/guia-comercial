@@ -1,0 +1,35 @@
+extends layout
+
+block title
+  title Guía Comercial
+
+block content
+  h1 Guía Comercial
+
+  form.filtro-form(action="/" method="GET")
+    input(
+      type="search"
+      name="q"
+      placeholder="Buscar por nombre o dirección..."
+      value=filtros.q
+    )
+
+    select(name="ramo")
+      option(value="") Todos los ramos
+      each r in ramos
+        option(value=r selected=(filtros.ramo === r))= r
+
+    button(type="submit") Filtrar
+    if filtros.q || filtros.ramo
+      a.limpiar-filtro(href="/") Limpiar
+
+  if comercios.length
+    ul.lista-comercios
+      each comercio in comercios
+        li.comercio-item
+          a(href=`/comercios/${comercio.id}`)= comercio.nombre
+          p Ramo: #{comercio.ramo}
+          p Teléfono: #{comercio.telefono}
+          p Dirección: #{comercio.direccion}
+  else
+    p No hay negocios que coincidan con el filtro seleccionado.
